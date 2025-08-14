@@ -1,0 +1,8 @@
+{
+  "cinemaHall": {
+    "name": "PVR Cinemas",
+    "location": "Mumbai",
+    "capacity": 150,
+    "ticketPrice": 250
+  }
+}
